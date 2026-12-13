@@ -1,0 +1,10 @@
+.git
+.gitignore
+.deploy
+diagnostics
+docs
+scripts
+README.md
+Jenkinsfile
+compose.yaml
+*.log
