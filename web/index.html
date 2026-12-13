@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ops Web CI/CD</title>
+
+    <style>
+        body {
+            font-family: Arial, "Microsoft YaHei", sans-serif;
+            max-width: 760px;
+            margin: 60px auto;
+            padding: 20px;
+            line-height: 1.7;
+        }
+
+        .status {
+            color: #16803c;
+            font-weight: bold;
+        }
+
+        code {
+            background: #f2f4f7;
+            padding: 3px 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Ops Web 自动化部署演示</h1>
+
+    <p class="status">服务运行正常</p>
+
+    <p>
+        该页面由 Jenkins、Docker 和 Docker Compose 自动发布。
+    </p>
+
+    <p>
+        健康检查地址：<code>/health</code>
+    </p>
+
+    <p>
+        版本信息地址：<code>/version.json</code>
+    </p>
+</body>
+</html>
