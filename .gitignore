@@ -1,0 +1,4 @@
+.deploy/
+diagnostics/
+*.log
+.env
