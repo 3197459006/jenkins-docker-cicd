@@ -1,3 +1,5 @@
+name: ops-web-stack
+
 services:
   web:
     image: ${DEPLOY_IMAGE:-ops-web:manual-v1}
